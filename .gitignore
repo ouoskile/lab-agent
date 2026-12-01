@@ -1,0 +1,34 @@
+# ===== 环境变量与密钥（禁止上传）=====
+.env
+.env.*
+!.env.example
+!.env_example
+!frontend/.env.development
+
+# ===== Python =====
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ===== 前端 =====
+frontend/node_modules/
+frontend/dist/
+frontend/.tsbuild/
+
+# ===== 用户上传与运行时生成数据 =====
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/data/chroma/
+
+# ===== IDE / 系统 =====
+.idea/
+.vscode/
+frontend/.vscode/
+.acl-recovery/
+.DS_Store
+Thumbs.db
+
+# ===== 日志 =====
+*.log
